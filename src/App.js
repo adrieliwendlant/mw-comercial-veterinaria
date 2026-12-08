@@ -55,6 +55,11 @@ const IMG = {
   logoFooter:    process.env.PUBLIC_URL+'/images/logo-mw-footer.png',
 
   products: {
+    elegance_shampoo_suave: process.env.PUBLIC_URL+'/images/produtos/elegance-shampoo-suave.jpg',
+    elegance_shampoo_neutralizador: process.env.PUBLIC_URL+'/images/produtos/elegance-shampoo-neutralizador.jpg',
+    elegance_mascara_lamelar: process.env.PUBLIC_URL+'/images/produtos/elegance-mascara-lamelar.jpg',
+    elegance_fluido_lamelar: process.env.PUBLIC_URL+'/images/produtos/elegance-fluido-lamelar.jpg',
+    elegance_deo_colonia: process.env.PUBLIC_URL+'/images/produtos/elegance-deo-colonia.jpg',
     nuria_pitaya: process.env.PUBLIC_URL+'/images/produtos/nuria-pitaya.jpg',
     nuria_cupuacu: process.env.PUBLIC_URL+'/images/produtos/nuria-cupuacu.jpg',
     nuria_moanna: process.env.PUBLIC_URL+'/images/produtos/nuria-moanna.jpg',
@@ -244,6 +249,12 @@ const PRODUCTS = [
   { id:108, name:'Dolce Pet Banho a Seco e Limpa Orelha', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_banho', desc:'Banho a seco para higienização entre banhos e limpa orelha para a rotina de cuidados.', link:null },
   { id:109, name:'Vuelo', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'vuelo', desc:'Linha de cuidados do dia a dia, vegana e hipoalergênica: shampoos Pele Sensível, Hidratante, Filhotes, Clareador e 2 em 1, condicionador, máscara, leave-in, fluido, banho a seco, deo colônia e espuma bucal.', link:null },
   { id:110, name:'Connect', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:null, desc:'Linha inspirada na natureza, com extratos de tucumã e patauá que oferecem hidratação potente para pelos e pele dos pets.', link:null },
+  /* Dolce Elegance — linha 05.09 Five Nine */
+  { id:140, name:'Dolce Elegance Shampoo Suave', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'elegance_shampoo_suave', desc:'Linha Dolce Elegance (05.09 Five Nine). Higieniza, hidrata e prepara a pelagem, com vitamina B5, aminoácidos biomiméticos e bioativos prebióticos. Limpeza delicada com cuidado da fibra. 1 litro, diluição 1:5 ou 1:10.', link:null },
+  { id:141, name:'Dolce Elegance Shampoo Neutralizador de Odores', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'elegance_shampoo_neutralizador', desc:'Pré-lavagem da linha Dolce Elegance: higieniza, neutraliza odores e facilita o processo. Ativos condicionantes que ajudam no brilho, controle de frizz, secagem e escovação. 1 litro, diluição 1:5 ou 1:10.', link:null },
+  { id:142, name:'Dolce Elegance Máscara Líquida Lamelar', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'elegance_mascara_lamelar', desc:'Tecnologia lamelar: repara, sela a cutícula, reduz a porosidade e dá brilho e desembaraço. Age em 60 a 90 segundos, agilizando o banho e tosa. 300 ml.', link:null },
+  { id:143, name:'Dolce Elegance Fluido Lamelar', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'elegance_fluido_lamelar', desc:'Leave-in de finalização: protege, disciplina e dá acabamento. Ajuda no desembaraço, promove brilho e maciez e forma uma película contra agressões mecânicas e térmicas. 300 ml.', link:null },
+  { id:144, name:'Dolce Elegance Deo Colônia', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'elegance_deo_colonia', desc:'A assinatura final do banho Dolce Elegance: a fragrância que o tutor leva para casa. 300 ml.', link:null },
   /* Labocare — suplementos */
   { id:121, name:'UPgrax Condro', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_upgrax_condro', desc:'Suporte nutricional para as articulações de cães e gatos, com glicosamina, condroitina, colágeno hidrolisado, ômega 3 (EPA e DHA) e minerais orgânicos. Apresentações 600 e 1200, em cápsulas.', link:null },
   { id:122, name:'Condrocare', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_condrocare', desc:'Suplemento articular em pó com colágeno tipo II hidrolisado e minerais. Complementa o UPgrax Condro no cuidado da mobilidade.', link:null },
