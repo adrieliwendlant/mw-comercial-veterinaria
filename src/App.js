@@ -3,7 +3,7 @@ import {
   Search, Menu, X, Plus, Minus, Phone, MapPin, Star, Syringe, Bug,
   FlaskConical, Activity, Thermometer, Stethoscope, Pill, MoreHorizontal,
   Mail, Clock, Truck, Sun, Headphones, Check, Send, MessageCircle,
-  ShoppingBag, Trash2, ArrowRight, ExternalLink, User, BookOpen,
+  ShoppingBag, Trash2, ArrowRight, ExternalLink, User, BookOpen, Sparkles,
 } from 'lucide-react';
 import SEO from './seo.json';
 
@@ -55,6 +55,24 @@ const IMG = {
   logoFooter:    process.env.PUBLIC_URL+'/images/logo-mw-footer.png',
 
   products: {
+    nuria_pitaya: process.env.PUBLIC_URL+'/images/produtos/nuria-pitaya.jpg',
+    nuria_cupuacu: process.env.PUBLIC_URL+'/images/produtos/nuria-cupuacu.jpg',
+    nuria_moanna: process.env.PUBLIC_URL+'/images/produtos/nuria-moanna.jpg',
+    dolce_shampoos: process.env.PUBLIC_URL+'/images/produtos/dolce-shampoos.jpg',
+    dolce_condicionadores: process.env.PUBLIC_URL+'/images/produtos/dolce-condicionadores.jpg',
+    dolce_fluidos: process.env.PUBLIC_URL+'/images/produtos/dolce-fluidos.jpg',
+    dolce_deo: process.env.PUBLIC_URL+'/images/produtos/dolce-deo.jpg',
+    dolce_banho: process.env.PUBLIC_URL+'/images/produtos/dolce-banho.jpg',
+    vuelo: process.env.PUBLIC_URL+'/images/produtos/vuelo.jpg',
+    labocare_upgrax_condro: process.env.PUBLIC_URL+'/images/produtos/labocare-upgrax-condro.jpg',
+    labocare_condrocare: process.env.PUBLIC_URL+'/images/produtos/labocare-condrocare.jpg',
+    labocare_upgrax_3: process.env.PUBLIC_URL+'/images/produtos/labocare-upgrax-3.jpg',
+    labocare_upgrax_neuro: process.env.PUBLIC_URL+'/images/produtos/labocare-upgrax-neuro.jpg',
+    labocare_upquera: process.env.PUBLIC_URL+'/images/produtos/labocare-upquera.jpg',
+    labocare_proteincare: process.env.PUBLIC_URL+'/images/produtos/labocare-proteincare.jpg',
+    labocare_proteincare_onco: process.env.PUBLIC_URL+'/images/produtos/labocare-proteincare-onco.jpg',
+    labocare_aminocare: process.env.PUBLIC_URL+'/images/produtos/labocare-aminocare.jpg',
+    labocare_hemolicare: process.env.PUBLIC_URL+'/images/produtos/labocare-hemolicare.jpg',
     simparic:                    process.env.PUBLIC_URL+'/images/produtos/simparic.jpg',
     simparic_trio:               process.env.PUBLIC_URL+'/images/produtos/simparic-trio.jpg',
     ectofend:                    process.env.PUBLIC_URL+'/images/produtos/ectofend.jpg',
@@ -127,6 +145,9 @@ const IMG = {
     jeferson:        process.env.PUBLIC_URL+'/images/team/jeferson.jpg',
     rafael:          process.env.PUBLIC_URL+'/images/team/rafael.jpg',
     vinicius:        process.env.PUBLIC_URL+'/images/team/vinicius.jpg',
+    gabriela:        process.env.PUBLIC_URL+'/images/team/gabriela.jpg',
+    valeria:         process.env.PUBLIC_URL+'/images/team/valeria.jpg',
+    eduarda:         process.env.PUBLIC_URL+'/images/team/eduarda.jpg',
   },
 
   // 4 posts do Instagram (quadrados, 400x400px recomendado)
@@ -167,6 +188,8 @@ const CATEGORIES = [
   { id: 'antiemetic',label: 'Antieméticos',        icon: FlaskConical },
   { id: 'diag',      label: 'Testes Diagnóstico',  icon: Search },
   { id: 'other',     label: 'Antibióticos',        icon: ShoppingBag },
+  { id: 'higiene',   label: 'Higiene e Estética',  icon: Sparkles },
+  { id: 'suplementos',label: 'Suplementos',        icon: Activity },
 ];
 
 /* ─── PRODUTOS ───────────────────────────────────────────────────── */
@@ -210,6 +233,28 @@ const PRODUCTS = [
   { id:36, name:'Uranotest® FeLV-FIV',         brand:'Urano',  cat:'diag',       sp:['cat'],       img:'uranotest_felv_fiv',      desc:'Detecção simultânea de antígenos da leucemia felina (FeLV) e anticorpos da imunodeficiência felina (FIV). Caixas com 5, 10 e 30 testes.', link:'https://www.uranodiagnostics.com/pt-br/produtos/uranotest-felv-fiv' },
   { id:37, name:'Uranotest® Giardia',          brand:'Urano',  cat:'diag',       sp:['dog','cat'], img:'uranotest_giardia',       desc:'Detecção do antígeno de Giardia spp. nas fezes de cães e gatos. Diagnóstico rápido da giardíase.',                               link:'https://www.uranodiagnostics.com/pt-br/produtos/uranotest-giardia' },
   { id:38, name:'Uranotest® Parvovírus-Coronavírus', brand:'Urano', cat:'diag',  sp:['dog'],       img:'uranotest_parvo',         desc:'Detecção simultânea do antígeno do Parvovírus Canino e do Coronavírus nas fezes. Caixas com 5, 10 e 20 testes.',                link:'https://www.uranodiagnostics.com/pt-br/produtos/uranotest-parvovirus-coronavirus' },
+  /* Dolce Pet — higiene e estética */
+  { id:101, name:'Núria Pitaya Real', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'nuria_pitaya', desc:'Linha profissional com trealose: hidratação profunda, brilho e perfume duradouro. Hipoalergênica, com shampoos, condicionador, máscara de hidratação extrema, fluidos e deo colônia.', link:null },
+  { id:102, name:'Núria Cupuaçu da Amazônia', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'nuria_cupuacu', desc:'Linha profissional Núria com máscara de nutrição celular. Shampoos suave, clareador e neutralizador de odores, condicionador, leave-in, fluidos e deo colônia.', link:null },
+  { id:103, name:'Núria Flor de Moanna', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'nuria_moanna', desc:'Linha profissional Núria com máscara de blindagem molecular. Shampoos, condicionador, leave-in, fluido desembaraçador, fluido finalizador e deo colônia.', link:null },
+  { id:104, name:'Dolce Pet Shampoos', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_shampoos', desc:'Shampoos profissionais: Suave, Limpeza Intensa, Neutralizador de Odores, Clareador Tonalizante, Neutro, Liso Absoluto, Volume Supremo, Face a Face e Máxima Antioleosidade. Diluições 1:10, 1:5 e pronto uso, até 5 litros.', link:null },
+  { id:105, name:'Dolce Pet Condicionadores e Máscaras', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_condicionadores', desc:'Condicionador, Condicionador Neutro e Liso Absoluto; máscaras Hidratação Reconstrutora, Volume Supremo, 50 Segundos e Liso Absoluto. Brilho e maciez para a pelagem.', link:null },
+  { id:106, name:'Dolce Pet Fluidos e Leave-in', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_fluidos', desc:'Fluido Fixador, Fluido Volume Supremo, Fluido Desembaraçador, Fluido Finalizador Térmico e Leave-in para o acabamento do banho e tosa.', link:null },
+  { id:107, name:'Dolce Pet Deo Colônias', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_deo', desc:'Fragrâncias exclusivas com encapsulamento de alta fixação: Max Pet, Baby, Cereja e Avelã, Larimar, Iolita e edições limitadas.', link:null },
+  { id:108, name:'Dolce Pet Banho a Seco e Limpa Orelha', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'dolce_banho', desc:'Banho a seco para higienização entre banhos e limpa orelha para a rotina de cuidados.', link:null },
+  { id:109, name:'Vuelo', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:'vuelo', desc:'Linha de cuidados do dia a dia, vegana e hipoalergênica: shampoos Pele Sensível, Hidratante, Filhotes, Clareador e 2 em 1, condicionador, máscara, leave-in, fluido, banho a seco, deo colônia e espuma bucal.', link:null },
+  { id:110, name:'Connect', brand:'Dolce Pet', cat:'higiene', sp:['dog','cat'], img:null, desc:'Linha inspirada na natureza, com extratos de tucumã e patauá que oferecem hidratação potente para pelos e pele dos pets.', link:null },
+  /* Labocare — suplementos */
+  { id:121, name:'UPgrax Condro', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_upgrax_condro', desc:'Suporte nutricional para as articulações de cães e gatos, com glicosamina, condroitina, colágeno hidrolisado, ômega 3 (EPA e DHA) e minerais orgânicos. Apresentações 600 e 1200, em cápsulas.', link:null },
+  { id:122, name:'Condrocare', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_condrocare', desc:'Suplemento articular em pó com colágeno tipo II hidrolisado e minerais. Complementa o UPgrax Condro no cuidado da mobilidade.', link:null },
+  { id:123, name:'UPgrax 3', brand:'Labocare', cat:'suplementos', sp:['dog'], img:'labocare_upgrax_3', desc:'Suplemento de ômega 3 (EPA e DHA) para cães, nas versões 500 e 1000, com 30 cápsulas.', link:null },
+  { id:124, name:'UPgrax Neuro', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_upgrax_neuro', desc:'Suporte ao sistema nervoso central com DHA, EPA, vitaminas E e C e selênio orgânico. Indicado para cães idosos, filhotes em desenvolvimento, cães em treinamento e pets que precisam de suporte cognitivo.', link:null },
+  { id:125, name:'UpQuera', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_upquera', desc:'Suplemento para pele e pelagem com vitaminas B1 e B5, cistina, levedura Saccharomyces cerevisiae e ômega 3 (EPA e DHA). Apresentações de 250, 750 e 1500 mg.', link:null },
+  { id:126, name:'Betaflora', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:null, desc:'Suplemento Labocare para cães e gatos. Fale com o representante da sua região para indicações e apresentações.', link:null },
+  { id:127, name:'Proteincare', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_proteincare', desc:'Suplemento proteico para cães e gatos, em potes de 300 g e 700 g.', link:null },
+  { id:128, name:'Protein Care ONCO', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_proteincare_onco', desc:'Whey protein desenvolvido para cães e gatos em tratamento oncológico, para apoiar a nutrição na recuperação.', link:null },
+  { id:129, name:'Aminocare', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_aminocare', desc:'Suplemento com whey protein, BCAA, aminoácidos, vitaminas e minerais quelatados. Apoia desenvolvimento, recuperação física e saúde geral em todas as fases da vida.', link:null },
+  { id:130, name:'Hemolicare', brand:'Labocare', cat:'suplementos', sp:['dog','cat'], img:'labocare_hemolicare', desc:'Suplemento para a saúde hematológica de cães e gatos, indicado em casos de anemia, fraqueza, pós-operatório e deficiências nutricionais.', link:null },
 ];
 
 /* ─── EQUIPE ─────────────────────────────────────────────────────── */
@@ -218,10 +263,13 @@ const TEAM = [
   { id:2,  name:'Adrieli Wendlant',            role:'Gerente',                tier:'leadership',   region:null,                                   phone:'(55) 9 9999-8055', initials:'AW', hidePhone:true,  photo: IMG.team.adrieli  },
   { id:3,  name:'Taysa da Silva Caye',         role:'Coordenadora Comercial', tier:'coordination', region:'Região de Passo Fundo',                phone:'(55) 9 9693-8002', initials:'TC', hidePhone:true,  photo: IMG.team.taysa    },
   { id:4,  name:'Bibiana Reis',                role:'Coordenadora Comercial', tier:'coordination', region:'Região de Santa Maria',                phone:'(55) 9 9155-3064', initials:'BR', hidePhone:true,  photo: IMG.team.bibiana  },
-  { id:6,  name:'Ana Luiza Menegatti',         role:'Promotora Técnica',      tier:'promoters',    region:'Rio Grande do Sul',                    phone:'(54) 9 9933-3133', initials:'AM', photo: IMG.team.ana_luiza },
+  { id:26, name:'Gabriela Creutzberg',         role:'Coordenadora Técnica',   tier:'coordination', region:null,                                   phone:null,               initials:'GC', hidePhone:true,  photo: IMG.team.gabriela },
+  { id:6,  name:'Ana Luiza Menegatti',         role:'Focal Point Diagnóstico',tier:'promoters',    region:'Rio Grande do Sul',                    phone:'(54) 9 9933-3133', initials:'AM', photo: IMG.team.ana_luiza },
   { id:7,  name:'Camila Ribas',                role:'Promotora Técnica',      tier:'promoters',    region:'Rio Grande do Sul',                    phone:'(55) 9 9657-4230', initials:'CR', photo: IMG.team.camila   },
   { id:5,  name:'Kauana Pazzini',              role:'Promotora Técnica',      tier:'promoters',    region:'Região de Passo Fundo',                phone:'(54) 9 9656-6684', initials:'KP', photo: IMG.team.kauana   },
   { id:8,  name:'Laura Spode de Arruda',       role:'Promotora Técnica',      tier:'promoters',    region:'Rio Grande do Sul',                    phone:'(55) 9 9679-6677', initials:'LA', photo: IMG.team.laura    },
+  { id:27, name:'Valéria Beltrame',            role:'Promotora Técnica',      tier:'promoters',    region:'Região de Erechim',                    phone:'(49) 9 9994-7009', initials:'VB', photo: IMG.team.valeria  },
+  { id:28, name:'Eduarda Rodrigues',           role:'Promotora Técnica',      tier:'promoters',    region:'Região de Bagé',                       phone:'(53) 9 9936-7496', initials:'ER', photo: IMG.team.eduarda  },
   { id:9,  name:'Ana Karoline Severo',         role:'Representante Comercial',tier:'reps',         region:'Região de Cachoeira do Sul',           phone:'(55) 9 9129-7759', initials:'AK', photo: IMG.team.ana_karoline },
   { id:10, name:'Andreas Basso Dalaqua',       role:'Representante Comercial',tier:'reps',         region:'Região de Santa Cruz do Sul',          phone:'(51) 9 9981-7846', initials:'AD', photo: IMG.team.andreas },
   { id:11, name:'Andryara Panizzon',           role:'Representante Comercial',tier:'reps',         region:'Região de Passo Fundo',                phone:'(54) 9 9904-9778', initials:'AP', photo: IMG.team.andryara },
@@ -230,10 +278,10 @@ const TEAM = [
   { id:14, name:'Giovani Chiaradia',           role:'Representante Comercial',tier:'reps',         region:'Região de Erechim',                    phone:'(55) 9 9952-4221', initials:'GC', photo: IMG.team.giovani },
   { id:15, name:'Isabela Dartora Pinheiro',    role:'Representante Comercial',tier:'reps',         region:'Região de Soledade',                   phone:'(54) 9 9211-6063', initials:'ID', photo: IMG.team.isabela },
   { id:16, name:'Joana Catapan',               role:'Representante Comercial',tier:'reps',         region:'Região de Frederico Westphalen',       phone:'(54) 9 9906-5702', initials:'JC', photo: IMG.team.joana },
-  { id:17, name:'Messias Ratslaff',            role:'Representante Comercial',tier:'reps',         region:'Região de Santa Rosa',                 phone:'(55) 9 9933-5401', initials:'MR', photo: IMG.team.messias },
+  { id:17, name:'Messias Ratslaff',            role:'Representante Comercial',tier:'reps',         region:'Região Noroeste e Missões',             phone:'(55) 9 9933-5401', initials:'MR', photo: IMG.team.messias },
   { id:18, name:'Newton Luis Bareta',          role:'Representante Comercial',tier:'reps',         region:'Região de Vacaria',                    phone:'(54) 9 9938-3253', initials:'NB', photo: IMG.team.newton },
   { id:19, name:'Sabrina Lopes de Oliveira',   role:'Representante Comercial',tier:'reps',         region:'Região de Bagé / Santana do Livramento',phone:'(55) 9 9654-9020', initials:'SO', photo: IMG.team.sabrina },
-  { id:20, name:'Virginia Bensch Raffaelli',   role:'Representante Comercial',tier:'reps',         region:'Região de Ijuí',                       phone:'(41) 9 9616-3928', initials:'VR', photo: IMG.team.virginia },
+  { id:20, name:'Virginia Bensch Raffaelli',   role:'Representante Comercial',tier:'reps',         region:'Região Noroeste',                       phone:'(41) 9 9616-3928', initials:'VR', photo: IMG.team.virginia },
   { id:22, name:'Claudia Machado',        role:'Administrativo / Financeiro', tier:'internal', region:null, phone:null, initials:'CM', photo: IMG.team.claudia_machado },
   { id:23, name:'Jeferson Przibilowicz',  role:'Estoque',              tier:'internal', region:null, phone:null, initials:'JP', photo: IMG.team.jeferson },
   { id:24, name:'Rafael Wildner',         role:'Auxiliar de Estoque',  tier:'internal', region:null, phone:null, initials:'RW', photo: IMG.team.rafael },
@@ -298,7 +346,7 @@ function Avatar({ src, initials, size = 56 }) {
         src={src}
         alt={initials}
         onError={() => setErr(true)}
-        style={{ width: size, height: size, borderRadius: '50%', objectFit: 'cover', display: 'block', border: `1px solid ${t.teal}40`, flexShrink: 0 }}
+        style={{ width: size, height: size, borderRadius: '50%', objectFit: 'cover', objectPosition: 'center 22%', display: 'block', border: `1px solid ${t.teal}40`, flexShrink: 0 }}
       />
     );
   }
@@ -539,7 +587,7 @@ function HomePage({ navigate }) {
         <div style={{ maxWidth:'1080px',margin:'0 auto',position:'relative',zIndex:2,textAlign:'center',width:'100%' }}>
           <div className="fu" style={{ display:'inline-flex',alignItems:'center',gap:'10px',padding:'8px 16px',borderRadius:'100px',border:`1px solid ${t.teal}40`,background:`${t.teal}0e`,fontSize:'12px',letterSpacing:'.05em',textTransform:'uppercase',color:t.tealLuminous,fontWeight:500,marginBottom:'32px' }}>
             <span style={{ width:'6px',height:'6px',borderRadius:'50%',backgroundColor:t.teal }} />
-            Distribuidor Zoetis e Urano · Rio Grande do Sul
+            Distribuidor Zoetis, Urano, Dolce Pet e Labocare · RS
           </div>
           <h1 className="fd fu" style={{ fontSize:'clamp(2.25rem,5.5vw,4rem)',fontWeight:700,letterSpacing:'-.025em',lineHeight:1.05,color:t.mist,marginBottom:'24px',animationDelay:'80ms' }}>
             A parceira estratégica<br/>do seu <span style={{ color:t.teal }}>estabelecimento veterinário</span>
@@ -585,7 +633,7 @@ function HomePage({ navigate }) {
                 Há mais de <span style={{ color:t.obsidian,fontWeight:800 }}>40 anos</span> dando suporte<br/>a estabelecimentos<br/>veterinários do RS
               </h2>
               <p style={{ fontSize:'16px',color:t.anthracite,lineHeight:1.65,marginBottom:'16px' }}>
-                Distribuímos as linhas <strong style={{ color:t.obsidian }}>Zoetis</strong> de animais de companhia no interior do Rio Grande do Sul e a linha <strong style={{ color:t.obsidian }}>Urano</strong> para todo o estado, com agilidade na entrega, qualidade no armazenamento e suporte técnico especializado.
+                Distribuímos as linhas <strong style={{ color:t.obsidian }}>Zoetis</strong> de animais de companhia, <strong style={{ color:t.obsidian }}>Urano</strong>, <strong style={{ color:t.obsidian }}>Dolce Pet</strong> e <strong style={{ color:t.obsidian }}>Labocare</strong> no interior do Rio Grande do Sul, com agilidade na entrega, qualidade no armazenamento e suporte técnico especializado.
               </p>
               <p style={{ fontSize:'16px',color:t.anthracite,lineHeight:1.65,marginBottom:'28px' }}>
                 Nosso objetivo é desenvolver o mercado veterinário e melhorar a qualidade de vida dos pets.
@@ -786,7 +834,7 @@ function AboutPage({ navigate }) {
               Estamos há <strong style={{ color:t.teal }}>mais de 40 anos</strong> no mercado veterinário, e ao longo da nossa história fomos lapidando nosso método de trabalho. Desde o armazenamento dos medicamentos até o atendimento, somos referência no Estado.
             </p>
             <p style={{ fontSize:'17px',color:t.mist,lineHeight:1.7,marginBottom:'32px' }}>
-              Nosso objetivo principal é desenvolver o mercado veterinário e, com isso, melhorar a qualidade de vida dos pets. Distribuímos a linha de animais de companhia da <strong style={{ color:t.teal }}>Zoetis</strong> para o interior do Rio Grande do Sul e <strong style={{ color:t.teal }}>Urano</strong> para todo o Rio Grande do Sul.
+              Nosso objetivo principal é desenvolver o mercado veterinário e, com isso, melhorar a qualidade de vida dos pets. Distribuímos a linha de animais de companhia da <strong style={{ color:t.teal }}>Zoetis</strong>, a linha <strong style={{ color:t.teal }}>Urano</strong>, a <strong style={{ color:t.teal }}>Dolce Pet</strong> e a <strong style={{ color:t.teal }}>Labocare</strong> para o interior do Rio Grande do Sul.
             </p>
             <PrimaryBtn onClick={() => navigate('contact')}>Fale Conosco</PrimaryBtn>
           </div>
@@ -832,6 +880,7 @@ function AboutPage({ navigate }) {
 function ProductsPage({ addToQuote, quoteItems }) {
   const [species,setSpecies]   = useState('all');
   const [category,setCategory] = useState('all');
+  const [brand,setBrand]       = useState('all');
   const [search,setSearch]     = useState('');
   const [sort,setSort]         = useState('relevance');
 
@@ -839,26 +888,27 @@ function ProductsPage({ addToQuote, quoteItems }) {
     let r = PRODUCTS.filter(p => {
       const mSp  = species==='all'||p.sp.includes(species);
       const mCat = category==='all'||p.cat===category;
+      const mBr  = brand==='all'||p.brand===brand;
       const q    = search.toLowerCase().trim();
       const mQ   = !q||p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q);
-      return mSp&&mCat&&mQ;
+      return mSp&&mCat&&mBr&&mQ;
     });
     if(sort==='az')  r=[...r].sort((a,b)=>a.name.localeCompare(b.name));
     if(sort==='cat') r=[...r].sort((a,b)=>a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name));
     return r;
-  },[species,category,search,sort]);
+  },[species,category,brand,search,sort]);
 
   return (
     <>
       <section style={{ padding:'56px 24px 32px',textAlign:'center' }}>
         <div style={{ maxWidth:'900px',margin:'0 auto' }}>
-          <SectionHeader kicker="Catálogo" title="Produtos" subtitle="Catálogo completo de produtos Zoetis e Urano para animais de companhia, distribuídos pela MW Comercial Veterinária." />
+          <SectionHeader kicker="Catálogo" title="Produtos" subtitle="Catálogo de produtos Zoetis, Urano, Dolce Pet e Labocare para animais de companhia, distribuídos pela MW Comercial Veterinária." />
           <div style={{ maxWidth:'720px',margin:'0 auto 32px',padding:'18px 22px',background:`${t.teal}08`,border:`1px solid ${t.teal}25`,borderRadius:'12px',display:'flex',gap:'14px',alignItems:'flex-start',textAlign:'left' }}>
             <div style={{ width:'32px',height:'32px',flexShrink:0,borderRadius:'8px',background:`${t.teal}15`,display:'flex',alignItems:'center',justifyContent:'center' }}>
               <MapPin size={16} color={t.tealLuminous} strokeWidth={2}/>
             </div>
             <div style={{ flex:1,fontSize:'13px',color:t.mistSoft,lineHeight:1.55 }}>
-              <strong style={{ color:t.mist,fontWeight:600 }}>Nossa cobertura:</strong> distribuímos a linha <strong style={{ color:t.tealLuminous }}>Zoetis</strong> para o interior do Rio Grande do Sul e a linha <strong style={{ color:t.tealLuminous }}>Urano</strong> para todo o estado. Selecione os produtos e preencha o formulário — você será direcionado ao representante da sua região.
+              <strong style={{ color:t.mist,fontWeight:600 }}>Nossa cobertura:</strong> distribuímos as linhas <strong style={{ color:t.tealLuminous }}>Zoetis</strong>, <strong style={{ color:t.tealLuminous }}>Urano</strong>, <strong style={{ color:t.tealLuminous }}>Dolce Pet</strong> e <strong style={{ color:t.tealLuminous }}>Labocare</strong> para o interior do Rio Grande do Sul. Selecione os produtos e preencha o formulário — você será direcionado ao representante da sua região.
             </div>
           </div>
           <div style={{ maxWidth:'560px',margin:'0 auto 8px' }}>
@@ -872,6 +922,11 @@ function ProductsPage({ addToQuote, quoteItems }) {
       </section>
       <section style={{ padding:'0 24px 32px' }}>
         <div style={{ maxWidth:'1280px',margin:'0 auto' }}>
+          <div style={{ display:'flex',gap:'8px',justifyContent:'center',marginBottom:'16px',flexWrap:'wrap' }}>
+            {[{id:'all',label:'Todas as marcas'},{id:'Zoetis',label:'Zoetis'},{id:'Urano',label:'Urano'},{id:'Dolce Pet',label:'Dolce Pet'},{id:'Labocare',label:'Labocare'}].map(b => (
+              <button key={b.id} onClick={()=>setBrand(b.id)} className="sm" style={{ padding:'8px 18px',borderRadius:'8px',backgroundColor:brand===b.id?`${t.teal}18`:'transparent',color:brand===b.id?t.tealLuminous:t.mistSoft,border:`1px solid ${brand===b.id?t.teal+'60':t.divider}`,fontSize:'13px',fontWeight:600,cursor:'pointer' }}>{b.label}</button>
+            ))}
+          </div>
           <div style={{ display:'flex',gap:'8px',justifyContent:'center',marginBottom:'16px',flexWrap:'wrap' }}>
             {[{id:'all',label:'Todos'},{id:'dog',label:'Cães'},{id:'cat',label:'Gatos'}].map(s => (
               <button key={s.id} onClick={()=>setSpecies(s.id)} className="sm" style={{ padding:'10px 22px',borderRadius:'100px',backgroundColor:species===s.id?t.teal:'transparent',color:species===s.id?t.obsidian:t.mist,border:`1.5px solid ${species===s.id?t.teal:t.divider}`,fontSize:'14px',fontWeight:600,cursor:'pointer' }}>{s.label}</button>
@@ -939,7 +994,7 @@ function ProductCard({ product, onAdd, inQuote }) {
       <div style={{ width:'100%',aspectRatio:'1',background:t.obsidian,display:'flex',alignItems:'center',justifyContent:'center',overflow:'hidden',position:'relative' }}>
         {imgSrc && !imgErr
           ? <img src={imgSrc} alt={product.name} onError={()=>setImgErr(true)} style={{ width:'100%',height:'100%',objectFit:'contain',padding:'20px',transition:'transform 300ms ease',transform:hovered?'scale(1.05)':'scale(1)' }} />
-          : <Pill size={40} color={t.mistGhost} strokeWidth={1.2}/>
+          : (product.cat==='higiene' ? <Sparkles size={40} color={t.mistGhost} strokeWidth={1.2}/> : product.cat==='suplementos' ? <Activity size={40} color={t.mistGhost} strokeWidth={1.2}/> : <Pill size={40} color={t.mistGhost} strokeWidth={1.2}/>)
         }
         {/* Badge espécie */}
         <div style={{ position:'absolute',top:'10px',left:'10px',display:'flex',gap:'4px' }}>
@@ -964,10 +1019,10 @@ function ProductCard({ product, onAdd, inQuote }) {
           <button onClick={onAdd} className="bp sm" disabled={inQuote} style={{ flex:1,padding:'8px 12px',background:inQuote?`${t.vital}15`:`${t.teal}18`,color:inQuote?t.vital:t.tealLuminous,border:`1px solid ${inQuote?t.vital+'40':t.teal+'40'}`,borderRadius:'8px',fontSize:'12px',fontWeight:600,cursor:inQuote?'default':'pointer',fontFamily:"'Helvetica Neue',Helvetica,Arial,sans-serif",display:'flex',alignItems:'center',justifyContent:'center',gap:'5px' }}>
             {inQuote?<><Check size={12} strokeWidth={3}/> Adicionado</>:<><Plus size={12} strokeWidth={2.5}/> Orçamento</>}
           </button>
-          <a href={product.link} target="_blank" rel="noopener noreferrer" className="sm" style={{ padding:'8px 10px',background:'transparent',border:`1px solid ${t.divider}`,borderRadius:'8px',color:t.mistSoft,textDecoration:'none',display:'flex',alignItems:'center',flexShrink:0 }}
+          {product.link && <a href={product.link} target="_blank" rel="noopener noreferrer" className="sm" style={{ padding:'8px 10px',background:'transparent',border:`1px solid ${t.divider}`,borderRadius:'8px',color:t.mistSoft,textDecoration:'none',display:'flex',alignItems:'center',flexShrink:0 }}
             onMouseEnter={e=>{e.currentTarget.style.borderColor=`${t.teal}50`;e.currentTarget.style.color=t.tealLuminous;}}
             onMouseLeave={e=>{e.currentTarget.style.borderColor=t.divider;e.currentTarget.style.color=t.mistSoft;}}
-          ><ExternalLink size={13}/></a>
+          ><ExternalLink size={13}/></a>}
         </div>
       </div>
     </div>
@@ -1292,7 +1347,7 @@ function SiteFooter({ navigate }) {
               <span style={{ color:t.tealLuminous,fontWeight:600 }}>13h30–18h</span>
             </div>
             <div style={{ display:'flex',gap:'8px',flexWrap:'wrap',marginTop:'14px' }}>
-              {['Zoetis','Urano'].map(d=><div key={d} style={{ padding:'6px 12px',borderRadius:'6px',background:t.surface,border:`1px solid ${t.divider}`,fontSize:'12px',color:t.mist,fontWeight:600 }}>{d}</div>)}
+              {['Zoetis','Urano','Dolce Pet','Labocare'].map(d=><div key={d} style={{ padding:'6px 12px',borderRadius:'6px',background:t.surface,border:`1px solid ${t.divider}`,fontSize:'12px',color:t.mist,fontWeight:600 }}>{d}</div>)}
             </div>
           </div>
         </div>
